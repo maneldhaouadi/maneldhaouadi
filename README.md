@@ -1,7 +1,7 @@
 
 # Hi, I'm Manel 👋
 
-**AI Engineering student @ ESPRIT** · LLM · RAG · Computer Vision · Multimodal AI
+**AI Engineering student ** · LLM · RAG · Computer Vision · Multimodal AI
 📍 Tunisia · 📬 Manel.Dhaouadi@esprit.tn · [LinkedIn](https://linkedin.com/in/manel-dhaouadi-013b042a6)
 
 I build AI products that actually ship: from data and model to a deployed app.
