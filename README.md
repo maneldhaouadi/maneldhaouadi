@@ -11,8 +11,8 @@ I build AI products that actually ship: from data and model to a deployed app.
 | Project | What it does | Stack |
 |---|---|---|
 | [MediRAG](https://github.com/maneldhaouadi/MediRAG) | Medical RAG assistant: AR/FR/EN voice, confidence scoring, PDF clinical reports | LangChain, ChromaDB, Mistral AI, Streamlit |
-| [Burnout-Detection](https://github.com/maneldhaouadi/Burnout-Detection) | ML/NLP burnout pipeline on 26K HR rows + fairness audit (EU AI Act, GDPR) | Scikit-learn, DistilRoBERTa, SMOTE |
-| [Echo-Heaven](https://github.com/maneldhaouadi/Echo-Heaven) | 7 real-time computer vision modules for humanitarian safety | PyTorch, YOLO, OpenCV, Django |
+| [Burnout-Detection] | ML/NLP burnout pipeline on 26K HR rows + fairness audit (EU AI Act, GDPR) | Scikit-learn, DistilRoBERTa, SMOTE |
+| [Echo-Heaven] | 7 real-time computer vision modules for humanitarian safety | PyTorch, YOLO, OpenCV, Django |
 | MoveWise (in progress) | Multimodal rehabilitation assistant (video + voice + speech) | Team project |
 
 ## 🛠️ Tech stack
